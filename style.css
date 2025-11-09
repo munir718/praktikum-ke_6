@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header, footer {
+    background-color: aqua;
+    height: 20vh;
+}
+
+.container {
+    display: flex;
+    flex-grow: 1;
+}
+
+article {
+    flex-grow: 1;
+    background-color: lightgray;
+    order: 1;
+}
+
+nav {
+    width: 20vh;
+    background-color: blue;
+    order: 3;
+    color: white;
+}
+
+aside {
+    width: 20vh;
+    background-color: brown;
+    order: 2;
+    color: white;
+}
